@@ -1,2 +1,4 @@
-# local-flower-shop-isfahan-1405
-گل‌فروشی سنتی اصفهان — گل‌های تازه
+# گل‌فروشی سنتی اصفهان
+کسب‌وکار محلی
+
+https://beig-rules.github.io/local-flower-shop-isfahan-1405/
